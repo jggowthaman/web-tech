@@ -1,0 +1,15 @@
+
+.brand img{
+    width: 150px;
+    height: 150px;
+}
+.menus .nav a{
+    color: #025f83;
+    font-size: 15px;
+    font-weight:bold;
+    margin: 5px;
+}
+.menus .nav a:hover{
+    color: #479a15;
+    border: 10px;
+}

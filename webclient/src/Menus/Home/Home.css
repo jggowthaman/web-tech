@@ -1,0 +1,86 @@
+.video-container video{
+    width: 100%;
+    height: 100%;
+}
+
+
+.herosec col{
+    margin: 10px;
+}
+
+.sec2{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+}
+.sec2 h1{
+    font-size: 30px;
+}
+
+.sec3{
+    
+    padding: 50px 20px;
+    
+}
+.left{
+    margin-top: 25%;
+    text-align: justify;
+}
+.right img{
+    width: 100%;
+    height: 100%;
+}
+/* 
+.sec4{
+    display: flex;
+    padding: 60px;
+}
+
+
+.leftimg img{
+    width: 500px;
+    height: 500px;
+    padding: 30px;
+    margin: 20px;
+}
+
+.rightcontent{
+    margin: 30px;
+   padding: 60px 20px;
+   text-align: justify;
+
+
+} */
+
+
+
+
+
+@media (min-width:320px) and (max-width:480px) {
+.sec2 .title{
+font-size: 20px;
+}
+
+.sec3{
+    display: block;
+}
+.left{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.left h1{
+    font-size: 28px;
+}
+  .left p {
+    font-size: 16px;
+  }
+
+
+
+
+
+
+}
